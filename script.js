@@ -1,11 +1,19 @@
-const openBtn = document.getElementById("openModal")
-const closeBtn = document.getElementById("closeModal")
-const modal = document.getElementById("modal")
+function showPopup(id) {
+    const popup = document.getElementById(id);
+    if (popup) {
+        popup.style.display = "block";
+    }
+}
 
-openBtn.addEventListener("click", () => {
-    modal.classList.add("open");
-});
+function closePopup(id) {
+    const popup = document.getElementById(id);
+    if (popup) {
+        popup.style.display = "none";
+    }
+}
 
-closeBtn.addEventListener("click", () => {
-    modal.classList.remove("open");
+window.addEventListener('load', () => {
+    if(typeof imageMapResize == "function") {
+        imageMapResize();
+    }
 });

@@ -22,4 +22,53 @@
         </div>
     </div>
 </div>
+
+<img src="elements/spine.png" usemap="#image-map" height="600">
+
+<map name="image-map">
+    <area alt="cervical" onclick="showPopup('cervical')" coords="62,11,69,4,76,7,78,15,88,21,92,30,87,35,97,44,96,51,90,57,94,63,102,73,114,84,124,97,120,103,113,102,108,107,100,102,93,105,87,116,81,123,64,87,56,55,53,36,53,18,55,12" shape="poly">
+    <area alt="thoracic" onclick="showPopup('thoracic')" coords="81,123,90,141,93,153,96,161,97,179,96,190,97,202,90,228,85,239,77,256,67,276,58,295,52,312,48,317,46,325,38,339,34,356,29,364,26,376,51,384,62,377,72,383,88,388,89,378,90,364,93,356,102,344,106,328,110,322,119,304,122,298,130,278,135,256,135,233,147,232,145,220,149,197,147,169,147,159,142,138,132,112,125,98,120,104,113,102,109,107,101,102,94,104" shape="poly">
+    <area alt="lumbar" onclick="showPopup('lumbar')" coords="27,376,24,385,18,393,15,409,15,424,12,435,14,452,14,471,18,483,22,508,27,518,39,535,48,547,54,547,68,528,70,521,75,518,84,519,91,506,88,496,85,475,82,448,81,423,86,397,87,387,72,382,62,376,51,383" shape="poly">
+    <area alt="sacral" onclick="showPopup('sacral')" coords="52,549,68,554,70,572,76,584,84,585,104,595,106,601,110,605,110,612,106,615,107,619,119,626,126,608,124,598,128,590,123,583,124,568,117,563,117,553,116,545,108,544,103,541,104,531,101,526,93,526,84,520,76,518,71,521" shape="poly">
+    <area alt="coccygeal" onclick="showPopup('coccygeal')" coords="105,619,115,625,104,636,88,644,86,640" shape="poly">
+</map>
+
+<div id="cervical" class="popup">
+    <div class="popup-content">
+        <span class="close" onclick="closePopup('cervical')">&times;</span>
+        <p>the cervical vertebrae!</p>
+    </div>
+</div>
+
+<div id="thoracic" class="popup">
+    <div class="popup-content">
+        <span class="close" onclick="closePopup('thoracic')">&times;</span>
+        <p>the thoracic vertebrae!</p>
+    </div>
+</div>
+
+<div id="lumbar" class="popup">
+    <div class="popup-content">
+        <span class="close" onclick="closePopup('lumbar')">&times;</span>
+        <p>the lumbar vertebrae!</p>
+    </div>
+</div>
+
+<div id="sacral" class="popup">
+    <div class="popup-content">
+        <span class="close" onclick="closePopup('sacral')">&times;</span>
+        <p>the sacral vertebrae!</p>
+    </div>
+</div>
+
+<div id="coccygeal" class="popup">
+    <div class="popup-content">
+        <span class="close" onclick="closePopup('coccygeal')">&times;</span>
+        <p>the coccygeal vertebrae!</p>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/image-map-resizer@1.0.10/js/imageMapResizer.min.js"></script>
+<script src="script.js" defer></script>
+
 </body>

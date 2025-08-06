@@ -32,12 +32,17 @@
         <button type="button" onclick="closePopup()">ok</button>
     </div>
 </div>
+
 <script>
 let popup = document.getElementById("popup");
 function openPopup() {
-    
+    popup.classList.add("open-popup");
+}
+function closePopup() {
+    popup.classList.remove("open-popup");
 }
 </script>
+
 
     <h1>the neuron</h1>
     <h3>the fundamental unit of the brain and nervous system!</h3>
