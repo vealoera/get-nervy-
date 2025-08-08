@@ -3,9 +3,10 @@
 
 <head>
     <meta charset="utf-8">
-    <title>the lobes</title>
+    <title>get nervy!</title>
     <link rel="stylesheet" href="main.css">
     <link rel="icon" type="image/x-icon" href="elements/favicon.ico">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=VT323">
 </head>
 
 <body>
@@ -13,7 +14,7 @@
     <a href="index.html">home</a>
     <a href="aboutme.html">about me :)</a>
     <div class="dropdown">
-        <button class="dropbtn">learn!<i class="fa fa-caret-down"></i></button>
+        <button class="dropbtn" style="font-family: VT323">learn!<i class="fa fa-caret-down"></i></button>
         <div class="dropdown-content">
             <a href="neuron.html">the neuron</a>
             <a href="lobes.html">the lobes</a>
@@ -27,43 +28,54 @@
     <h3>identifiable regions of the cerebral cortex!</h3>
     <h5>fun fact:</h5>
 
-    <img src="elements/brainlobes.png" usemap="#image-map" alt="interactive image" width="400">
+    <img id="brainImage" src="elements/brainlobes.png" usemap="#brainMap" alt="brain" width="400">
 
 <map name="image-map">
-    <area alt="frontal" onclick="showPopup('frontal')" coords="709,67,696,107,641,120,616,138,611,154,612,172,624,192,626,205,607,224,596,256,592,273,574,310,570,354,558,371,540,389,544,403,566,433,547,445,533,460,461,480,418,507,394,555,380,580,358,601,334,644,331,682,240,692,178,687,149,677,106,644,74,594,65,537,47,504,52,457,47,419,55,386,65,354,88,325,93,296,127,271,151,230,207,187,237,165,277,150,318,127,369,115,425,95,486,75,544,68,596,60,642,64,674,63" shape="poly">
-    <area alt="parietal" onclick="showPopup('parietal')" coords="719,67,705,104,696,113,653,119,626,133,614,156,634,199,633,208,616,220,601,249,593,282,580,312,576,337,566,368,553,380,541,399,568,434,589,426,614,425,652,397,705,384,709,390,1034,442,1037,412,1044,400,1125,323,1130,315,1119,291,1083,259,1077,231,1055,209,1014,187,970,146,919,116,905,111,892,101,856,97,830,78,788,73,749,72" shape="poly">
-    <area alt="occipital" onclick="showPopup('occipital')" coords="1130,318,1151,335,1160,348,1159,364,1185,390,1194,425,1220,459,1224,473,1219,488,1223,523,1217,544,1200,590,1180,617,1143,639,1094,647,1048,645,1013,657,965,650,943,643,936,633,956,620,971,603,988,595,1009,549,1027,521,1042,510,1033,449,1042,404" shape="poly">
-    <area alt="temporal" onclick="showPopup('temporal')" coords="704,390,659,396,620,423,615,432,579,432,551,444,538,460,490,471,459,483,420,509,401,541,383,580,371,591,346,623,338,644,335,684,341,695,360,717,380,744,403,765,424,773,444,788,472,797,504,793,523,786,566,782,599,768,615,754,623,737,652,726,677,715,706,707,724,691,739,695,764,698,797,690,848,685,885,672,908,664,938,650,945,646,936,633,946,625,958,620,973,603,987,595,1014,537,1024,521,1041,510,1032,442" shape="poly">
+    <area alt="frontal" onclick="showPopup('frontalPopup')" coords="709,67,696,107,641,120,616,138,611,154,612,172,624,192,626,205,607,224,596,256,592,273,574,310,570,354,558,371,540,389,544,403,566,433,547,445,533,460,461,480,418,507,394,555,380,580,358,601,334,644,331,682,240,692,178,687,149,677,106,644,74,594,65,537,47,504,52,457,47,419,55,386,65,354,88,325,93,296,127,271,151,230,207,187,237,165,277,150,318,127,369,115,425,95,486,75,544,68,596,60,642,64,674,63" shape="poly">
+    <area alt="parietal" onclick="showPopup('parietalPopup')" coords="719,67,705,104,696,113,653,119,626,133,614,156,634,199,633,208,616,220,601,249,593,282,580,312,576,337,566,368,553,380,541,399,568,434,589,426,614,425,652,397,705,384,709,390,1034,442,1037,412,1044,400,1125,323,1130,315,1119,291,1083,259,1077,231,1055,209,1014,187,970,146,919,116,905,111,892,101,856,97,830,78,788,73,749,72" shape="poly">
+    <area alt="occipital" onclick="showPopup('occipitalPopup')" coords="1130,318,1151,335,1160,348,1159,364,1185,390,1194,425,1220,459,1224,473,1219,488,1223,523,1217,544,1200,590,1180,617,1143,639,1094,647,1048,645,1013,657,965,650,943,643,936,633,956,620,971,603,988,595,1009,549,1027,521,1042,510,1033,449,1042,404" shape="poly">
+    <area alt="temporal" onclick="showPopup('temporalPopup')" coords="704,390,659,396,620,423,615,432,579,432,551,444,538,460,490,471,459,483,420,509,401,541,383,580,371,591,346,623,338,644,335,684,341,695,360,717,380,744,403,765,424,773,444,788,472,797,504,793,523,786,566,782,599,768,615,754,623,737,652,726,677,715,706,707,724,691,739,695,764,698,797,690,848,685,885,672,908,664,938,650,945,646,936,633,946,625,958,620,973,603,987,595,1014,537,1024,521,1041,510,1032,442" shape="poly">
 </map>
 
 <div id="frontal" class="popup">
     <div class="popup-content">
-        <span class="close" onclick="closePopup('frontal')">&times;</span>
+        <span class="close" onclick="closePopup('frontalPopup')">&times;</span>
         <p>the frontal lobe!</p>
     </div>
 </div>
 
 <div id="parietal" class="popup">
     <div class="popup-content">
-        <span class="close" onclick="closePopup('parietal')">&times;</span>
+        <span class="close" onclick="closePopup('parietalPopup')">&times;</span>
         <p>the parietal lobe!</p>
     </div>
 </div>
 
 <div id="occipital" class="popup">
     <div class="popup-content">
-        <span class="close" onclick="closePopup('occipital')">&times;</span>
+        <span class="close" onclick="closePopup('occipitalPopup')">&times;</span>
         <p>the occipital lobe!</p>
     </div>
 </div>
 
 <div id="temporal" class="popup">
     <div class="popup-content">
-        <span class="close" onclick="closePopup('temporal')">&times;</span>
+        <span class="close" onclick="closePopup('temporalPopup')">&times;</span>
         <p>the temporal lobe!</p>
     </div>
 </div>
 
-<script src="https://cdn.jsdelivr.net/npm/image-map-resizer@1.0.10/js/imageMapResizer.min.js"></script>
-<script src="script.js" defer></script>
+
+<script src="https://unpkg.com/cursor-effects@latest/dist/browser.js"></script>
+
+<script type="module">
+  import { ghostCursor } from "https://unpkg.com/cursor-effects@latest/dist/esm.js";
+
+  new ghostCursor();
+</script>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/imagemapster/1.5.4/jquery.imagemapster.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/image-map-resizer@1.0.10/js/imageMapResizer.min.js"></script>
+    <script src="script.js"></script>
 </body>

@@ -3,9 +3,10 @@
 
 <head>
     <meta charset="utf-8">
-    <title>the neuron</title>
+    <title>get nervy!</title>
     <link rel="stylesheet" href="main.css">
     <link rel="icon" type="image/x-icon" href="elements/favicon.ico">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=VT323">
 </head>
 
 <body>
@@ -13,7 +14,7 @@
     <a href="index.html">home</a>
     <a href="aboutme.html">about me :)</a>
     <div class="dropdown">
-        <button class="dropbtn">learn!<i class="fa fa-caret-down"></i></button>
+        <button class="dropbtn" style="font-family: VT323">learn!<i class="fa fa-caret-down"></i></button>
         <div class="dropdown-content">
             <a href="neuron.html">the neuron</a>
             <a href="lobes.html">the lobes</a>
@@ -48,4 +49,12 @@ function closePopup() {
     <h3>the fundamental unit of the brain and nervous system!</h3>
     <h5>fun fact:</h5>
     <img src="elements/neuron.png" height="200">
+
+<script src="https://unpkg.com/cursor-effects@latest/dist/browser.js"></script>
+
+<script type="module">
+  import { ghostCursor } from "https://unpkg.com/cursor-effects@latest/dist/esm.js";
+
+  new ghostCursor();
+</script>
 </body>
